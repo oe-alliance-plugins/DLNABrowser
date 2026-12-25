@@ -1,0 +1,11 @@
+<setupxml>
+	<setup key="DLNABrowser" title="DLNA Browser Settings">
+		<item level="0" text="Sort by" description="Order of the files. With title and date the folders are always shown first. The yellow button of the file list changes it too.">config.plugins.dlnabrowser.sort</item>
+		<item level="0" text="Show covers" description="Load the cover or a preview of the selected entry from the server.">config.plugins.dlnabrowser.covers</item>
+		<item level="0" text="Play the next movie automatically" description="Continue with the next movie of the folder when a movie ends.">config.plugins.dlnabrowser.autoplay</item>
+		<item level="0" text="Player" description="Player for movies and music. The other ones need the plugin ServiceApp.">config.plugins.dlnabrowser.player</item>
+		<item level="0" text="Slideshow interval" description="How long each picture is shown.">config.plugins.dlnabrowser.slideshow</item>
+		<item level="0" text="Repeat slideshow" description="Start again with the first picture after the last one.">config.plugins.dlnabrowser.repeat</item>
+		<item level="0" text="More servers" description="Only needed for servers that are not found: their IP address or the address of their description (http://...xml), separated by commas.">config.plugins.dlnabrowser.servers</item>
+	</setup>
+</setupxml>
