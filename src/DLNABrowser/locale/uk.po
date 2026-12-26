@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: DLNABrowser\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-08 10:12+0200\n"
+"POT-Creation-Date: 2026-12-26 00:39+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: litvcom\n"
 "Language-Team: \n"
@@ -16,98 +16,214 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Poedit-SearchPath-0: .\n"
 
-#: ../plugin.py:717 ../plugin.py:718
-msgid " "
-msgstr " "
+#, python-format
+msgid "%d entry"
+msgid_plural "%d entries"
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../plugin.py:356
-msgid "/"
-msgstr "/"
+#, python-format
+msgid "%d media server found"
+msgid_plural "%d media servers found"
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../plugin.py:735 ../plugin.py:736
-msgid "10"
-msgstr "10"
+#, python-format
+msgid "%d seconds"
+msgstr ""
 
-#: ../plugin.py:735 ../plugin.py:736
-msgid "15"
-msgstr "15"
+msgid "About the DLNA Browser"
+msgstr ""
 
-#: ../plugin.py:736
-msgid "20"
-msgstr "20"
+msgid "Authors"
+msgstr ""
 
-#: ../plugin.py:735 ../plugin.py:736
-msgid "5"
-msgstr "5"
+msgid "Back to the previous folder"
+msgstr ""
 
-#: ../plugin.py:152
-msgid "Add all"
-msgstr "Додати все"
+msgid "Back to the servers"
+msgstr ""
 
-#: ../plugin.py:1011
+msgid "Browse the media servers in the network"
+msgstr ""
+
+msgid "Change the order"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Collecting the files..."
+msgstr ""
+
+msgid "Continue"
+msgstr ""
+
+msgid "Continue with the next movie of the folder when a movie ends."
+msgstr ""
+
+msgid "Contributors"
+msgstr ""
+
+msgid "DLNA Browser Settings"
+msgstr ""
+
+msgid "DLNA Music Player"
+msgstr ""
+
 msgid "DLNA/uPnP Browser"
 msgstr "DLNA/UPnP браузер"
 
-#: ../plugin.py:739
-msgid "DeviceList Refresh Interval"
-msgstr "Проміжок оновлення пристроїв"
+msgid "Date, newest first"
+msgstr ""
 
-#: ../plugin.py:741
-msgid "Enable Autostart for DLNA Browser"
-msgstr "Включити автозапуск для DLNA-браузера"
+msgid "Default player"
+msgstr ""
 
-#: ../plugin.py:715 ../plugin.py:828
-msgid "Exit"
-msgstr "Вихід"
+msgid "How long each picture is shown."
+msgstr ""
 
-#: ../plugin.py:395
-msgid "No"
-msgstr "Ні"
+msgid "INFO"
+msgstr ""
 
-#: ../plugin.py:475
+msgid "License"
+msgstr ""
+
+msgid "Load the cover or a preview of the selected entry from the server."
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
+msgid "MENU"
+msgstr ""
+
+msgid "Media servers"
+msgstr ""
+
+msgid "More servers"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "No media server found. Is it switched on and in the same network?"
+msgstr ""
+
+msgid "Nothing found."
+msgstr ""
+
+msgid "Only needed for servers that are not found: their IP address or the address of their description (http://...xml), separated by commas."
+msgstr ""
+
+msgid "Open the folder or play the file"
+msgstr ""
+
+msgid "Order of the files. With title and date the folders are always shown first. The yellow button of the file list changes it too."
+msgstr ""
+
+msgid "Order of the server"
+msgstr ""
+
+msgid "Pause"
+msgstr ""
+
+msgid "Pause or continue"
+msgstr ""
+
+msgid "Play all"
+msgstr ""
+
+msgid "Play all files of the folder"
+msgstr ""
+
+msgid "Play the next movie automatically"
+msgstr ""
+
+msgid "Player"
+msgstr ""
+
+msgid "Player for movies and music. The other ones need the plugin ServiceApp."
+msgstr ""
+
 msgid "Please wait, Loading image."
 msgstr "Зачекайте, триває завантаження зображення."
 
-#: ../plugin.py:831
-msgid "Reload Device"
-msgstr "Перезавантажити пристрій"
-
-#: ../plugin.py:716
-msgid "Save"
-msgstr "Зберегти"
-
-#: ../plugin.py:830
-msgid "Setting"
-msgstr "Налаштування"
-
-#: ../plugin.py:151
-msgid "Show Device"
-msgstr "Показати пристрої"
-
-#: ../plugin.py:740
-msgid "Slideshow Interval"
-msgstr "Проміжок слайд-шоу"
-
-#: ../plugin.py:829
-msgid "Start"
-msgstr "Старт"
-
-#: ../plugin.py:396
-msgid "Stop playing this movie?"
-msgstr "Зупинити відтворення?"
-
-#: ../plugin.py:1011
-msgid "This is dlna/upnp client using djmount."
+msgid "Previous"
 msgstr ""
 
-#: ../plugin.py:154
-msgid "Top"
-msgstr "Топ"
+msgid "Repeat slideshow"
+msgstr ""
 
-#: ../plugin.py:153
-msgid "Up"
-msgstr "Вгору"
+msgid "Search"
+msgstr ""
 
-#: ../plugin.py:395
-msgid "Yes"
-msgstr "Так"
+msgid "Search again"
+msgstr ""
+
+msgid "Search for a title on the server"
+msgstr ""
+
+msgid "Searching for media servers..."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Show covers"
+msgstr ""
+
+msgid "Show or hide the title"
+msgstr ""
+
+msgid "Show the files of the server"
+msgstr ""
+
+msgid "Skip back"
+msgstr ""
+
+msgid "Skip forward"
+msgstr ""
+
+msgid "Slideshow"
+msgstr ""
+
+msgid "Slideshow interval"
+msgstr ""
+
+msgid "Sort"
+msgstr ""
+
+msgid "Sort by"
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Start again with the first picture after the last one."
+msgstr ""
+
+msgid "Start or stop the slideshow"
+msgstr ""
+
+#, python-format
+msgid "The folder cannot be loaded: %s"
+msgstr ""
+
+msgid "This file cannot be played."
+msgstr ""
+
+msgid "This picture cannot be shown."
+msgstr ""
+
+msgid "This server cannot search."
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Translators"
+msgstr ""
+
+msgid "Version"
+msgstr ""

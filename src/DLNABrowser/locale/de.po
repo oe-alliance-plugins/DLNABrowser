@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-08 10:12+0200\n"
+"POT-Creation-Date: 2026-12-26 00:39+0100\n"
 "PO-Revision-Date: 2022-04-24 19:11+0200\n"
 "Last-Translator: Manfred Aabye <openmanniland@gmx.de>\n"
 "Language-Team: \n"
@@ -15,101 +15,217 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.0.1\n"
 
-#: ../plugin.py:717 ../plugin.py:718
-msgid " "
-msgstr " "
+#, python-format
+msgid "%d entry"
+msgid_plural "%d entries"
+msgstr[0] "%d Eintrag"
+msgstr[1] "%d Einträge"
 
-#: ../plugin.py:356
-msgid "/"
-msgstr "/"
+#, python-format
+msgid "%d media server found"
+msgid_plural "%d media servers found"
+msgstr[0] "%d Medienserver gefunden"
+msgstr[1] "%d Medienserver gefunden"
 
-#: ../plugin.py:735 ../plugin.py:736
-msgid "10"
-msgstr "10"
+#, python-format
+msgid "%d seconds"
+msgstr "%d Sekunden"
 
-#: ../plugin.py:735 ../plugin.py:736
-msgid "15"
-msgstr "15"
+msgid "About the DLNA Browser"
+msgstr "Über den DLNA-Browser"
 
-#: ../plugin.py:736
-msgid "20"
-msgstr "20"
+msgid "Authors"
+msgstr "Autoren"
 
-#: ../plugin.py:735 ../plugin.py:736
-msgid "5"
-msgstr "5"
+msgid "Back to the previous folder"
+msgstr "Zurück zum vorherigen Ordner"
 
-#: ../plugin.py:152
-msgid "Add all"
-msgstr "Alle hinzufügen"
+msgid "Back to the servers"
+msgstr "Zurück zu den Servern"
 
-#: ../plugin.py:1011
+msgid "Browse the media servers in the network"
+msgstr "Medienserver im Netzwerk durchsuchen"
+
+msgid "Change the order"
+msgstr "Reihenfolge ändern"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Collecting the files..."
+msgstr "Dateien werden gesammelt..."
+
+msgid "Continue"
+msgstr "Fortsetzen"
+
+msgid "Continue with the next movie of the folder when a movie ends."
+msgstr "Nach dem Ende eines Films mit dem nächsten Film des Ordners weitermachen."
+
+msgid "Contributors"
+msgstr "Mitwirkende"
+
+msgid "DLNA Browser Settings"
+msgstr "DLNA-Browser Einstellungen"
+
+msgid "DLNA Music Player"
+msgstr "DLNA-Musikplayer"
+
 msgid "DLNA/uPnP Browser"
 msgstr "DLNA/uPnP Browser"
 
-#: ../plugin.py:739
-msgid "DeviceList Refresh Interval"
-msgstr "Geräteliste Aktualisierungs Intervall"
+msgid "Date, newest first"
+msgstr "Datum, neueste zuerst"
 
-#: ../plugin.py:741
-msgid "Enable Autostart for DLNA Browser"
-msgstr "AutoStart für DLNA-Browser aktivieren"
+msgid "Default player"
+msgstr "Standardplayer"
 
-#: ../plugin.py:715 ../plugin.py:828
-msgid "Exit"
-msgstr "Beenden"
+msgid "How long each picture is shown."
+msgstr "Wie lange jedes Bild gezeigt wird."
 
-#: ../plugin.py:395
-msgid "No"
-msgstr "Nein"
+msgid "INFO"
+msgstr "INFO"
 
-#: ../plugin.py:475
+msgid "License"
+msgstr "Lizenz"
+
+msgid "Load the cover or a preview of the selected entry from the server."
+msgstr "Das Cover oder eine Vorschau des ausgewählten Eintrags vom Server laden."
+
+msgid "Loading..."
+msgstr "Wird geladen..."
+
+msgid "MENU"
+msgstr "MENÜ"
+
+msgid "Media servers"
+msgstr "Medienserver"
+
+msgid "More servers"
+msgstr "Weitere Server"
+
+msgid "Next"
+msgstr "Weiter"
+
+msgid "No media server found. Is it switched on and in the same network?"
+msgstr "Kein Medienserver gefunden. Ist er eingeschaltet und im selben Netzwerk?"
+
+msgid "Nothing found."
+msgstr "Nichts gefunden."
+
+msgid "Only needed for servers that are not found: their IP address or the address of their description (http://...xml), separated by commas."
+msgstr "Nur für Server nötig, die nicht gefunden werden: ihre IP-Adresse oder die Adresse ihrer Beschreibung (http://...xml), durch Kommas getrennt."
+
+msgid "Open the folder or play the file"
+msgstr "Ordner öffnen oder Datei abspielen"
+
+msgid "Order of the files. With title and date the folders are always shown first. The yellow button of the file list changes it too."
+msgstr "Reihenfolge der Dateien. Bei Titel und Datum stehen Ordner immer oben. Die gelbe Taste der Dateiliste ändert sie auch."
+
+msgid "Order of the server"
+msgstr "Reihenfolge des Servers"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Pause or continue"
+msgstr "Pause oder fortsetzen"
+
+msgid "Play all"
+msgstr "Alle abspielen"
+
+msgid "Play all files of the folder"
+msgstr "Alle Dateien des Ordners abspielen"
+
+msgid "Play the next movie automatically"
+msgstr "Nächsten Film automatisch abspielen"
+
+msgid "Player"
+msgstr "Player"
+
+msgid "Player for movies and music. The other ones need the plugin ServiceApp."
+msgstr "Player für Filme und Musik. Die anderen brauchen das Plugin ServiceApp."
+
 msgid "Please wait, Loading image."
 msgstr "Bitte warten, lade Bild."
 
-#: ../plugin.py:831
-msgid "Reload Device"
-msgstr "Geräteneustart"
+msgid "Previous"
+msgstr "Zurück"
 
-#: ../plugin.py:716
-msgid "Save"
-msgstr "Speichern"
+msgid "Repeat slideshow"
+msgstr "Diashow wiederholen"
 
-#: ../plugin.py:830
-msgid "Setting"
-msgstr "Einstellung"
+msgid "Search"
+msgstr "Suche"
 
-#: ../plugin.py:151
-msgid "Show Device"
-msgstr "Gerät anzeigen"
+msgid "Search again"
+msgstr "Neu suchen"
 
-#: ../plugin.py:740
-msgid "Slideshow Interval"
-msgstr "Slideshow Intervall"
+msgid "Search for a title on the server"
+msgstr "Auf dem Server nach einem Titel suchen"
 
-#: ../plugin.py:829
-msgid "Start"
-msgstr "Start"
+msgid "Searching for media servers..."
+msgstr "Medienserver werden gesucht..."
 
-#: ../plugin.py:396
-msgid "Stop playing this movie?"
-msgstr "Diesen Film stoppen?"
+msgid "Settings"
+msgstr "Einstellungen"
 
-#: ../plugin.py:1011
-msgid "This is dlna/upnp client using djmount."
-msgstr "Dies ist ein DLNA/UPnP Client mit djmount."
+msgid "Show covers"
+msgstr "Cover anzeigen"
 
-#: ../plugin.py:154
-msgid "Top"
-msgstr "Oben"
+msgid "Show or hide the title"
+msgstr "Titel ein- oder ausblenden"
 
-#: ../plugin.py:153
-msgid "Up"
-msgstr "Hoch"
+msgid "Show the files of the server"
+msgstr "Dateien des Servers anzeigen"
 
-#: ../plugin.py:395
-msgid "Yes"
-msgstr "ja"
+msgid "Skip back"
+msgstr "Zurückspringen"
+
+msgid "Skip forward"
+msgstr "Vorspringen"
+
+msgid "Slideshow"
+msgstr "Diashow"
+
+msgid "Slideshow interval"
+msgstr "Diashow-Intervall"
+
+msgid "Sort"
+msgstr "Sortieren"
+
+msgid "Sort by"
+msgstr "Sortieren nach"
+
+msgid "Source code"
+msgstr "Quellcode"
+
+msgid "Start again with the first picture after the last one."
+msgstr "Nach dem letzten Bild wieder mit dem ersten beginnen."
+
+msgid "Start or stop the slideshow"
+msgstr "Diashow starten oder stoppen"
+
+#, python-format
+msgid "The folder cannot be loaded: %s"
+msgstr "Der Ordner kann nicht geladen werden: %s"
+
+msgid "This file cannot be played."
+msgstr "Diese Datei kann nicht abgespielt werden."
+
+msgid "This picture cannot be shown."
+msgstr "Dieses Bild kann nicht angezeigt werden."
+
+msgid "This server cannot search."
+msgstr "Dieser Server kann nicht suchen."
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Translators"
+msgstr "Übersetzer"
+
+msgid "Version"
+msgstr "Version"
